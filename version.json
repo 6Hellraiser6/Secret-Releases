@@ -1,6 +1,6 @@
 {
-  "latest_version": "1.0.15",
-  "release_notes": "Это потому что я тебя люблю, малыш)",
+  "latest_version": "1.0.16",
+  "release_notes": "Тестовый релиз",
   "windows_url": "https://github.com/6Hellraiser6/Secret-Releases/releases/latest/download/Secret-Windows-x64.zip",
   "macos_dmg_url": "https://github.com/6Hellraiser6/Secret-Releases/releases/latest/download/Secret-macOS-ARM64.dmg",
   "macos_zip_url": "https://github.com/6Hellraiser6/Secret-Releases/releases/latest/download/Secret-macOS-ARM64.app.zip"
