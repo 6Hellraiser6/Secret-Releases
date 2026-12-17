@@ -1,6 +1,6 @@
 {
-  "latest_version": "1.0.1",
-  "release_notes": "Тестовый релиз. Добавлена система проверки обновлений и подготовлена автоматическая публикация сборок Windows и macOS.",
+  "latest_version": "1.0.2",
+  "release_notes": "Добавлена автоматическая загрузка и установка обновлений. Реализована фоновая загрузка, установка для Windows и macOS, сохранение пользовательских данных и восстановление предыдущей версии при ошибке.",
   "windows_url": "https://github.com/6Hellraiser6/Secret-Releases/releases/latest/download/Secret-Windows-x64.zip",
   "macos_dmg_url": "https://github.com/6Hellraiser6/Secret-Releases/releases/latest/download/Secret-macOS-ARM64.dmg",
   "macos_zip_url": "https://github.com/6Hellraiser6/Secret-Releases/releases/latest/download/Secret-macOS-ARM64.app.zip"
