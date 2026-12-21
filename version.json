@@ -1,6 +1,6 @@
 {
-  "latest_version": "1.0.22",
-  "release_notes": "Добавил заставку при запуске, немного мелких анимаций, мелкие улучшения интерфейса, и правильные склонения слов в некоторых расчетах. Обновляемся, и все будет классно :)",
+  "latest_version": "1.1.0",
+  "release_notes": "Добавлена панель пользователя, и статистика использования",
   "windows_url": "https://github.com/6Hellraiser6/Secret-Releases/releases/latest/download/Secret-Windows-x64.zip",
   "macos_dmg_url": "https://github.com/6Hellraiser6/Secret-Releases/releases/latest/download/Secret-macOS-ARM64.dmg",
   "macos_zip_url": "https://github.com/6Hellraiser6/Secret-Releases/releases/latest/download/Secret-macOS-ARM64.app.zip"
