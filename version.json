@@ -1,6 +1,6 @@
 {
-  "latest_version": "1.1.2",
-  "release_notes": "Много новых полезных фич) Обновляемся:)",
+  "latest_version": "1.1.3",
+  "release_notes": "Добавлена умная аналитика ошибок: диагностика повторяющихся проблем, определение места возникновения ошибок и расширенная информация для администрирования. Улучшена стабильность и сбор статистики приложения.",
   "windows_url": "https://github.com/6Hellraiser6/Secret-Releases/releases/latest/download/Secret-Windows-x64.zip",
   "macos_dmg_url": "https://github.com/6Hellraiser6/Secret-Releases/releases/latest/download/Secret-macOS-ARM64.dmg",
   "macos_zip_url": "https://github.com/6Hellraiser6/Secret-Releases/releases/latest/download/Secret-macOS-ARM64.app.zip"
